@@ -3,36 +3,21 @@
 To insert a new line, you can use the `\n` character:
 
 ```c
-#include <stdio.h>  
-  
-int main() {  
-  printf("MSK Institue \n");  
-  printf("Best for learn Coding in Shikohabad.");  
-  return 0;  
-}
+printf("MSK Institue \n");  
+printf("Best for learn Coding in Shikohabad.");
 ```
 
 You can also output multiple lines with a single `printf()` function. However, this could make the code harder to read:
 
 ```c
-#include <stdio.h>
-
-int main() {
-  printf("Hello World!\nI am learning C.\nAnd it is awesome!");
-  return 0;
-}
+printf("Hello World! \nI am learning C. \nAnd it is awesome!");
 ```
 
 > **Tip:** Two `\n` characters after each other will create a blank line:
 
 ```c
-#include <stdio.h>
-
-int main() {
-  printf("Hello World!\n\n");
-  printf("I am learning C.");
-  return 0;
-}
+printf("Hello World! \n\n");
+printf("I am learning C.");
 ```
 
 >___ 
@@ -49,4 +34,4 @@ int main() {
 >| \\" | Inserts a double quote character | printf("They call him \"Sumit\"."); |
 >___
 
-# [Next >>>](../05_Comments/01_comments.md)
+# [<<< Back](./01_output.md) : : [Next >>>](../05_Comments/01_comments.md)

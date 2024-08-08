@@ -38,4 +38,4 @@ int main() {
 }
 ```
 
-# [Next >>>](../04_Output/02_new_line.md)
+# [<<< Back](../03_Syntax/01_Syntax.md) : : [Next >>>](./02_new_line.md)

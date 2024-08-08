@@ -1,20 +1,22 @@
-# C Variables
+# Variables
 
-Variables are containers for storing data values, like numbers and characters.
+Variables are `containers` for storing `data` values, like `numbers` and `characters`.
 
 In C, there are different **types** of variables (defined with different keywords), for example:
 
--   `int` - stores integers (whole numbers), without decimals, such as `123` or `-123`
--   `float` - stores floating point numbers, with decimals, such as `19.99` or `-19.99`
--   `char` - stores single characters, such as `'a'` or `'B'`. Characters are surrounded by **single quotes**
+-   `int` -  without decimals, : `123` or `-123`
+-   `float` - with decimals, : `19.99` or `-19.99`
+-   `char` - stores `single` characters, such as `'a'` or `'B'`. Characters are surrounded by single quotes (`' '`)
 
 ## Declaring (Creating) Variables
 
-To create a variable, specify the **type** and assign it a **value**:
+To create a variable, specify the `type` and assign it a `value`:
 
 ### Syntax
 
-`type variableName = value;`
+```
+type variableName = value;
+```
 
 Where type is one of C types (such as `int`), and _variableName_ is the name of the variable (such as **x** or **myName**). The **equal sign** is used to assign a value to the variable.
 
@@ -41,21 +43,14 @@ y = 15;
 
 You learned from the [output chapter](#) that you can output values/print text with the `printf()` function:
 
-```c
-printf("Hello World!");
-```
-
 In many other programming languages (like [Python](), [Java](), and [C++]()), you would normally use a **print function** to display the value of a variable. However, this is not possible in C:
 
-### Example
 ```c
-int myNum = 15;  
-printf(myNum);  // Nothing happens
+int x = 15;  
+printf(x);  // Nothing happens
 ```
 
 To output variables in C, you must get familiar with something called "[format specifiers]()", which you will learn about in the next chapter.
-
-
 
 # Format Specifiers
 
@@ -66,8 +61,8 @@ A format specifier starts with a percentage sign `%`, followed by a character.
 For example, to output the value of an `int` variable, use the format specifier `%d` surrounded by double quotes (`""`), inside the `printf()` function:
 
 ```c
-int myNum = 15;  
-printf("%d", myNum);  // Outputs 15
+int x = 15;  
+printf("%d", x);  // Outputs 15
 ```
 
 To print other types, use `%c` for `char` and `%f` for `float`:
@@ -79,13 +74,14 @@ float myFloatNum = 5.99;   // Floating point number
 char myLetter = 'D';       // Character  
   
 // Print variables  
-printf("%d\\n", myNum);  
-printf("%f\\n", myFloatNum);  
-printf("%c\\n", myLetter);
+printf("%d\n", myNum);
+printf("%f\n", myFloatNum);
+printf("%c\n", myLetter);
 ```
 
-To combine both text and a variable, separate them with a comma inside the `printf()` function:
-```
+To `combine` both `text` and a `variable`, separate them with a comma inside the `printf()` function:
+
+```c
 int myNum = 15;  
 printf("My favorite number is: %d", myNum);
 ```
@@ -98,6 +94,26 @@ printf("My number is %d and my letter is %c", myNum, myLetter);
 ```
 
 You will learn more about [Data Types in a later chapter]().
+
+
+
+
+# Declare Multiple Variables
+
+To declare more than one variable of the same type, use a **comma-separated** list:
+
+```c
+int x = 5, y = 6, z = 50;  
+printf("%d", x + y + z);
+```
+
+You can also assign the **same value** to multiple variables of the same type:
+
+```c
+int x, y, z;  
+x = y = z = 50;  
+printf("%d", x + y + z);
+```
 
 
 
@@ -153,24 +169,6 @@ printf("%d", sum);
 ```
 
 
-
-# Declare Multiple Variables
-
-To declare more than one variable of the same type, use a **comma-separated** list:
-
-```c
-int x = 5, y = 6, z = 50;  
-printf("%d", x + y + z);
-```
-
-You can also assign the **same value** to multiple variables of the same type:
-
-```c
-int x, y, z;  
-x = y = z = 50;  
-printf("%d", x + y + z);
-```
-
 # C Variable Names
 
 All C **variables** must be **identified** with **unique names**.
@@ -213,9 +211,9 @@ float studentFee = 75.25;
 char studentGrade = 'B';  
   
 // Print variables  
-printf("Student id: %d\\n", studentID);  
-printf("Student age: %d\\n", studentAge);  
-printf("Student fee: %f\\n", studentFee);  
+printf("Student id: %d\n", studentID);  
+printf("Student age: %d\n", studentAge);  
+printf("Student fee: %f\n", studentFee);  
 printf("Student grade: %c", studentGrade);
 ```
 
@@ -230,11 +228,15 @@ int width = 6;
 int area;  
   
 // Calculate the area of a rectangle  
-area = length \* width;  
+area = length * width;  
   
 // Print the variables  
-printf("Length is: %d\\n", length);  
-printf("Width is: %d\\n", width);  
+printf("Length is: %d\n", length);  
+printf("Width is: %d\n", width);  
 printf("Area of the rectangle is: %d", area);
 ```
+
+
+# [<<< Back](../05_Comments/01_comments.md) : : [Next >>>](../07_Data_Types/01_Data_Types.md)
+
 

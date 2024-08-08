@@ -32,8 +32,12 @@ Multi-line comments start with `/*` and ends with `*/`.
 Any text between `/*` and `*/` will be ignored by the compiler:
 
 ```c
-/* The code below will print the words Hello World!  
-to the screen, and it is amazing */  
+/* 
+The code below will print
+the words Hello World!  
+to the screen, 
+and it is amazing 
+*/  
 printf("Hello World!");
 ```
 
@@ -42,3 +46,7 @@ printf("Hello World!");
 It is up to you which you want to use. Normally, we use `//` for short comments, and `/* */` for longer.
 
 **Good to know:** Before version **C99** (released in 1999), you could only use multi-line comments in C.
+
+
+# [<<< Back](../04_Output/02_new_line.md) : : [Next >>>](../06_Variables/01_variables.md)
+
