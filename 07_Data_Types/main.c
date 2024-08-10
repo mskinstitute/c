@@ -18,11 +18,17 @@ int main()
     char name[] = "Hello"; // string
     printf("\n%s", name);
 
-    float myNum2 = 334234.724; // float
-    printf("\n%f", myNum2);
+    float num = 3.1459;
+    printf("\n\nValue of num: %f\n", num);
 
-    float myNum3 = 234.72434234; // double
-    printf("\n%lf", myNum3);
+    double d_num = 3.1459;
+    printf("\nValue of num: %lf\n", d_num);
+
+    double s_num;
+    printf("Enter a double value: ");
+    scanf("%f", &s_num);
+    printf("Value of num: %f\n", s_num);
+
 
     float f1 = 35e5;
     double d1 = 12E4;
@@ -32,8 +38,9 @@ int main()
 
     float myFloatNum1 = 3.5;
 
-    printf("%f\n", myFloatNum1);   // Default will show 6 digits after the decimal point
+    printf("%f\n", myFloatNum1);   // Default will show 6
     printf("%.1f\n", myFloatNum1); // Only show 1 digit
     printf("%.2f\n", myFloatNum1); // Only show 2 digits
     printf("%.4f", myFloatNum1);   // Only show 4 digits
+    
 }

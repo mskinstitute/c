@@ -20,7 +20,7 @@
 >
 >It was introduced in C99, and you must **import** the following header file to use it:
 >
->#include <stdbool.h\>
+>#include <stdbool.h>
 >
 >A boolean variable is declared with the `bool` keyword and can only take the values `true` or `false`:
 >

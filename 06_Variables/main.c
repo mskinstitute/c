@@ -3,9 +3,9 @@
 int main() { 
 
     // Create variables  
-    int myNum = 15;            // Integer (whole number)  
-    float myFloatNum = 5.99;   // Floating point number  
-    char myLetter = 'D';       // Character  
+    int myNum = 15;            // Integer (whole number)  %d
+    float myFloatNum = 5.99;   // Floating point number   %f
+    char myLetter = 'D';       // Character               %c
     
     // Print variables  
     printf("%d\n", myNum);
